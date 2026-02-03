@@ -1,0 +1,165 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: #f9f7f2; /* สีครีมอ่อน */
+    color: #333;
+    padding-top: 70px; /* เว้นที่ให้ Navbar */
+}
+
+/* Navbar สไตล์ล้านนาประยุกต์ */
+.navbar {
+    background-color: #5c3a21; /* สีน้ำตาลเข้ม */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.navbar-brand, .nav-link {
+    color: #f4d03f !important; /* สีทอง */
+}
+
+.nav-link:hover {
+    color: #fff !important;
+}
+
+/* ส่วนหัว (Hero Section) */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://source.unsplash.com/1600x900/?chiangmai,temple');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    border-left: 5px solid #bd2828; /* เส้นขอบแดง */
+    padding-left: 15px;
+    margin-bottom: 30px;
+    color: #5c3a21;
+}
+
+/* การ์ดตกแต่ง */
+.card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.footer {
+    background-color: #333;
+    color: #aaa;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* แผนที่ใน Modal */
+.map-container iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+/* ===== Hero Section ===== */
+.hero-section {
+    background-image: url("https://images.unsplash.com/photo-1598970605070-a38a6ccd3a2d?q=80&w=1920&auto=format&fit=crop");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    text-align: center;
+    position: relative;
+}
+
+/* overlay ทำให้ตัวหนังสืออ่านง่าย */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-top: 15px;
+}
+.hero-content h1 {
+    color: #ffd28a;   /* สีทองล้านนา */
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.hero-content p {
+    color: #ffffff;  /* สีขาว อ่านชัด */
+    font-size: 1.2rem;
+}
+
+.hero {
+  background-image: url("../images/bg.webp");
+  background-size: cover;
+}
+/* ===== Navbar ===== */
+.bg-brown {
+  background-color: #6b3e1e;
+}
+
+/* ===== Hero ===== */
+.hero {
+  min-height: 100vh;
+  background-image: url("../images/lampang.webp");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: bold;
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+}
+
+/* ===== Card Image ===== */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+
+
+
